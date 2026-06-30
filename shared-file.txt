@@ -2,7 +2,7 @@ Open Source Development Internship
 
 ==================================================
 
-Hello from Branch B
+Hello from Branch A and B
 
 Instructions:
 
